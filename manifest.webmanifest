@@ -1,0 +1,19 @@
+{
+  "name": "ميزان العدالة - محاكي المرافعات الجنائية",
+  "short_name": "ميزان العدالة",
+  "description": "محاكي محكمة عربي: اختر قضية، ترافع كتابةً أو بالصوت، واحصل على الحكم والتحليل والنقاط.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
